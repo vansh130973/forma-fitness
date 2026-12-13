@@ -1033,5 +1033,1433 @@ window.RECIPES = [
     "carbs": 82,
     "fat": 24,
     "emoji": "🍲"
+  },
+  {
+    "id": "v2-monday-preworkout",
+    "day": "Monday",
+    "slot": "preworkout",
+    "time": "6:00 AM",
+    "name": "Banana + water",
+    "ingredients": [
+      {
+        "name": "Banana (peeled)",
+        "amount": "1 medium (~120 g)"
+      },
+      {
+        "name": "Water",
+        "amount": "1 glass"
+      }
+    ],
+    "steps": [
+      "Peel and eat one medium banana.",
+      "Drink a glass of water. Optional before gym on Sunday."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "No cooking",
+    "kcal": 107,
+    "protein": 1,
+    "carbs": 27,
+    "fat": 0,
+    "emoji": "🍌",
+    "videos": []
+  },
+  {
+    "id": "v2-monday-breakfast",
+    "day": "Monday",
+    "slot": "breakfast",
+    "time": "8:15 AM",
+    "name": "Moong dal chilla",
+    "ingredients": [
+      {
+        "name": "Moong dal chilla",
+        "amount": "100 g dry split moong, 50 g onion/tomato, ginger, cumin, salt, 1 tsp oil; 200 g plain curd."
+      }
+    ],
+    "steps": [
+      "Moong dal chilla: Soak dal 3–4 hours in the fridge, drain and blend with ginger and a little water. Mix in chopped vegetables and spices. Spread batter on a hot nonstick tawa; cook both sides using the measured oil. Serve with curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "3 medium chillas | 15 min + soaking",
+    "kcal": 532,
+    "protein": 32,
+    "carbs": 76,
+    "fat": 13,
+    "emoji": "🥣",
+    "videos": [
+      {
+        "name": "Moong dal chilla",
+        "url": "https://www.youtube.com/watch?v=6JXC5N9hF6k",
+        "direct": true
+      }
+    ]
+  },
+  {
+    "id": "v2-monday-lunch",
+    "day": "Monday",
+    "slot": "lunch",
+    "time": "1:00 PM",
+    "name": "Everyday dal / moong dal + 2 rotis, sabji, salad & curd",
+    "ingredients": [
+      {
+        "name": "Everyday dal / moong dal",
+        "amount": "90 g dry moong or toor dal, 1 tomato, cumin, turmeric, ginger, 1 tsp oil, water."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "amount": "150 g cucumber/carrot/tomato, lemon, salt; 200–250 g plain curd."
+      }
+    ],
+    "steps": [
+      "Everyday dal / moong dal: Rinse dal and pressure-cook in water with turmeric until soft. Heat oil with cumin and ginger, add tomato and cook down. Stir into dal and simmer. Adjust water and salt.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed.",
+      "Cucumber salad and curd: Wash produce, chop and toss with lemon and a little salt. Serve fresh with plain curd. Choose unsweetened curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 25 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min / 1 side | 5 min",
+    "kcal": 892,
+    "protein": 44,
+    "carbs": 140,
+    "fat": 21,
+    "emoji": "🍛",
+    "videos": [
+      {
+        "name": "Everyday dal / moong dal",
+        "url": "https://www.youtube.com/results?search_query=Everyday+dal+moong+dal+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "url": "https://www.youtube.com/results?search_query=Cucumber+salad+and+curd+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-monday-snack",
+    "day": "Monday",
+    "slot": "snack",
+    "time": "4:30 PM",
+    "name": "Roasted chana and milk",
+    "ingredients": [
+      {
+        "name": "Roasted chana and milk",
+        "amount": "50 g plain roasted chana and 300 ml toned milk."
+      }
+    ],
+    "steps": [
+      "Roasted chana and milk: Measure chana into a bowl. Serve with plain milk, without added sugar. No cooking needed if milk is pasteurised; otherwise boil first."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 snack | 2 min",
+    "kcal": 370,
+    "protein": 20,
+    "carbs": 44,
+    "fat": 12,
+    "emoji": "🥛",
+    "videos": [
+      {
+        "name": "Roasted chana and milk",
+        "url": "https://www.youtube.com/results?search_query=Roasted+chana+and+milk+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-monday-dinner",
+    "day": "Monday",
+    "slot": "dinner",
+    "time": "7:00 PM",
+    "name": "Soya chunks curry / sabji + 2 rotis & vegetables",
+    "ingredients": [
+      {
+        "name": "Soya chunks curry / sabji",
+        "amount": "80 g dry soya chunks, 100 g onion/tomato, ginger, turmeric, cumin, garam masala, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      }
+    ],
+    "steps": [
+      "Soya chunks curry / sabji: Boil chunks according to the pack, rinse and squeeze out water. Cook onion and tomato with oil and spices. Add soya and water; simmer 8–10 minutes.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 25 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min",
+    "kcal": 666,
+    "protein": 54,
+    "carbs": 89,
+    "fat": 13,
+    "emoji": "🍲",
+    "videos": [
+      {
+        "name": "Soya chunks curry / sabji",
+        "url": "https://www.youtube.com/watch?v=fmD9cJ51xng",
+        "direct": true
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-tuesday-preworkout",
+    "day": "Tuesday",
+    "slot": "preworkout",
+    "time": "6:00 AM",
+    "name": "Banana + water",
+    "ingredients": [
+      {
+        "name": "Banana (peeled)",
+        "amount": "1 medium (~120 g)"
+      },
+      {
+        "name": "Water",
+        "amount": "1 glass"
+      }
+    ],
+    "steps": [
+      "Peel and eat one medium banana.",
+      "Drink a glass of water. Optional before gym on Sunday."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "No cooking",
+    "kcal": 107,
+    "protein": 1,
+    "carbs": 27,
+    "fat": 0,
+    "emoji": "🍌",
+    "videos": []
+  },
+  {
+    "id": "v2-tuesday-breakfast",
+    "day": "Tuesday",
+    "slot": "breakfast",
+    "time": "8:15 AM",
+    "name": "Besan chilla",
+    "ingredients": [
+      {
+        "name": "Besan chilla",
+        "amount": "100 g besan, 70 g onion/tomato/coriander, ajwain, turmeric, water, 1 tsp oil; 200 g plain curd."
+      }
+    ],
+    "steps": [
+      "Besan chilla: Whisk besan with water and spices to make a pourable batter. Stir in vegetables. Spread thinly on a hot tawa, cook until firm, flip and cook through. Serve with curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "3 medium chillas | 15 min",
+    "kcal": 578,
+    "protein": 30,
+    "carbs": 72,
+    "fat": 19,
+    "emoji": "🥣",
+    "videos": [
+      {
+        "name": "Besan chilla",
+        "url": "https://www.youtube.com/watch?v=SeW3Ae8JsSg",
+        "direct": true
+      }
+    ]
+  },
+  {
+    "id": "v2-tuesday-lunch",
+    "day": "Tuesday",
+    "slot": "lunch",
+    "time": "1:00 PM",
+    "name": "Chole masala + 2 rotis, sabji, salad & curd",
+    "ingredients": [
+      {
+        "name": "Chole masala",
+        "amount": "90 g dry chickpeas, 100 g onion/tomato, ginger, chole masala, cumin, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "amount": "150 g cucumber/carrot/tomato, lemon, salt; 200–250 g plain curd."
+      }
+    ],
+    "steps": [
+      "Chole masala: Soak chickpeas overnight in the fridge. Drain and pressure-cook in fresh water until tender. Saute onion, tomato and spices in oil; stir in chickpeas and simmer 8–10 minutes.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed.",
+      "Cucumber salad and curd: Wash produce, chop and toss with lemon and a little salt. Serve fresh with plain curd. Choose unsweetened curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 30 min + soaking / 2 rotis | 15 min + resting / 1 bowl | 15–20 min / 1 side | 5 min",
+    "kcal": 920,
+    "protein": 41,
+    "carbs": 140,
+    "fat": 26,
+    "emoji": "🍛",
+    "videos": [
+      {
+        "name": "Chole masala",
+        "url": "https://www.youtube.com/results?search_query=Chole+masala+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "url": "https://www.youtube.com/results?search_query=Cucumber+salad+and+curd+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-tuesday-snack",
+    "day": "Tuesday",
+    "slot": "snack",
+    "time": "4:30 PM",
+    "name": "Roasted chana and milk",
+    "ingredients": [
+      {
+        "name": "Roasted chana and milk",
+        "amount": "50 g plain roasted chana and 300 ml toned milk."
+      }
+    ],
+    "steps": [
+      "Roasted chana and milk: Measure chana into a bowl. Serve with plain milk, without added sugar. No cooking needed if milk is pasteurised; otherwise boil first."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 snack | 2 min",
+    "kcal": 370,
+    "protein": 20,
+    "carbs": 44,
+    "fat": 12,
+    "emoji": "🥛",
+    "videos": [
+      {
+        "name": "Roasted chana and milk",
+        "url": "https://www.youtube.com/results?search_query=Roasted+chana+and+milk+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-tuesday-dinner",
+    "day": "Tuesday",
+    "slot": "dinner",
+    "time": "7:00 PM",
+    "name": "Paneer bhurji + 2 rotis & vegetables",
+    "ingredients": [
+      {
+        "name": "Paneer bhurji",
+        "amount": "200 g low-fat paneer, 100 g onion/tomato/capsicum, cumin, turmeric, chilli, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      }
+    ],
+    "steps": [
+      "Paneer bhurji: Heat oil and cumin, saute vegetables and spices until soft. Crumble in paneer and stir for 2–3 minutes. Finish with coriander and lemon.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 15 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min",
+    "kcal": 750,
+    "protein": 52,
+    "carbs": 70,
+    "fat": 30,
+    "emoji": "🍲",
+    "videos": [
+      {
+        "name": "Paneer bhurji",
+        "url": "https://www.youtube.com/watch?v=187Vs9wucFE",
+        "direct": true
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-wednesday-preworkout",
+    "day": "Wednesday",
+    "slot": "preworkout",
+    "time": "6:00 AM",
+    "name": "Banana + water",
+    "ingredients": [
+      {
+        "name": "Banana (peeled)",
+        "amount": "1 medium (~120 g)"
+      },
+      {
+        "name": "Water",
+        "amount": "1 glass"
+      }
+    ],
+    "steps": [
+      "Peel and eat one medium banana.",
+      "Drink a glass of water. Optional before gym on Sunday."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "No cooking",
+    "kcal": 107,
+    "protein": 1,
+    "carbs": 27,
+    "fat": 0,
+    "emoji": "🍌",
+    "videos": []
+  },
+  {
+    "id": "v2-wednesday-breakfast",
+    "day": "Wednesday",
+    "slot": "breakfast",
+    "time": "8:15 AM",
+    "name": "Vegetable masala oats",
+    "ingredients": [
+      {
+        "name": "Vegetable masala oats",
+        "amount": "80 g rolled oats, 150 g mixed vegetables, 1 tsp oil, cumin, turmeric, 250–300 ml water; 250 g curd."
+      }
+    ],
+    "steps": [
+      "Vegetable masala oats: Heat oil and cumin. Add finely chopped vegetables and spices; saute briefly. Stir in oats and water. Simmer until soft, adding water as needed. Serve with curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 bowl | 15 min",
+    "kcal": 553,
+    "protein": 22,
+    "carbs": 76,
+    "fat": 19,
+    "emoji": "🥣",
+    "videos": [
+      {
+        "name": "Vegetable masala oats",
+        "url": "https://www.youtube.com/results?search_query=Vegetable+masala+oats+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-wednesday-lunch",
+    "day": "Wednesday",
+    "slot": "lunch",
+    "time": "1:00 PM",
+    "name": "Rajma masala + 2 rotis, sabji, salad & curd",
+    "ingredients": [
+      {
+        "name": "Rajma masala",
+        "amount": "90 g dry rajma, 100 g onion/tomato, ginger, cumin, garam masala, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "amount": "150 g cucumber/carrot/tomato, lemon, salt; 200–250 g plain curd."
+      }
+    ],
+    "steps": [
+      "Rajma masala: Soak beans overnight in the fridge, drain, then boil vigorously in fresh water for at least 30 minutes; continue cooking until completely soft (or follow a safe pressure-cooker method). Simmer with cooked onion-tomato masala.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed.",
+      "Cucumber salad and curd: Wash produce, chop and toss with lemon and a little salt. Serve fresh with plain curd. Choose unsweetened curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 35 min + soaking / 2 rotis | 15 min + resting / 1 bowl | 15–20 min / 1 side | 5 min",
+    "kcal": 880,
+    "protein": 43,
+    "carbs": 138,
+    "fat": 21,
+    "emoji": "🍛",
+    "videos": [
+      {
+        "name": "Rajma masala",
+        "url": "https://www.youtube.com/results?search_query=Rajma+masala+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "url": "https://www.youtube.com/results?search_query=Cucumber+salad+and+curd+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-wednesday-snack",
+    "day": "Wednesday",
+    "slot": "snack",
+    "time": "4:30 PM",
+    "name": "Roasted chana and milk",
+    "ingredients": [
+      {
+        "name": "Roasted chana and milk",
+        "amount": "50 g plain roasted chana and 300 ml toned milk."
+      }
+    ],
+    "steps": [
+      "Roasted chana and milk: Measure chana into a bowl. Serve with plain milk, without added sugar. No cooking needed if milk is pasteurised; otherwise boil first."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 snack | 2 min",
+    "kcal": 370,
+    "protein": 20,
+    "carbs": 44,
+    "fat": 12,
+    "emoji": "🥛",
+    "videos": [
+      {
+        "name": "Roasted chana and milk",
+        "url": "https://www.youtube.com/results?search_query=Roasted+chana+and+milk+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-wednesday-dinner",
+    "day": "Wednesday",
+    "slot": "dinner",
+    "time": "7:00 PM",
+    "name": "Soya chunks curry / sabji + 2 rotis & vegetables",
+    "ingredients": [
+      {
+        "name": "Soya chunks curry / sabji",
+        "amount": "80 g dry soya chunks, 100 g onion/tomato, ginger, turmeric, cumin, garam masala, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      }
+    ],
+    "steps": [
+      "Soya chunks curry / sabji: Boil chunks according to the pack, rinse and squeeze out water. Cook onion and tomato with oil and spices. Add soya and water; simmer 8–10 minutes.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 25 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min",
+    "kcal": 666,
+    "protein": 54,
+    "carbs": 89,
+    "fat": 13,
+    "emoji": "🍲",
+    "videos": [
+      {
+        "name": "Soya chunks curry / sabji",
+        "url": "https://www.youtube.com/watch?v=fmD9cJ51xng",
+        "direct": true
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-thursday-preworkout",
+    "day": "Thursday",
+    "slot": "preworkout",
+    "time": "6:00 AM",
+    "name": "Banana + water",
+    "ingredients": [
+      {
+        "name": "Banana (peeled)",
+        "amount": "1 medium (~120 g)"
+      },
+      {
+        "name": "Water",
+        "amount": "1 glass"
+      }
+    ],
+    "steps": [
+      "Peel and eat one medium banana.",
+      "Drink a glass of water. Optional before gym on Sunday."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "No cooking",
+    "kcal": 107,
+    "protein": 1,
+    "carbs": 27,
+    "fat": 0,
+    "emoji": "🍌",
+    "videos": []
+  },
+  {
+    "id": "v2-thursday-breakfast",
+    "day": "Thursday",
+    "slot": "breakfast",
+    "time": "8:15 AM",
+    "name": "Paneer sandwich",
+    "ingredients": [
+      {
+        "name": "Paneer sandwich",
+        "amount": "4 whole-wheat bread slices, 150 g low-fat paneer, 50 g cucumber/capsicum, mint chutney, pepper; 1 tsp oil."
+      }
+    ],
+    "steps": [
+      "Paneer sandwich: Crumble paneer with spices and chopped vegetables. Spread chutney on bread and add filling. Toast both sides in a pan using measured oil. Skip butter and mayonnaise."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "2 sandwiches | 15 min",
+    "kcal": 582,
+    "protein": 41,
+    "carbs": 54,
+    "fat": 23,
+    "emoji": "🥣",
+    "videos": [
+      {
+        "name": "Paneer sandwich",
+        "url": "https://www.youtube.com/results?search_query=Paneer+sandwich+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-thursday-lunch",
+    "day": "Thursday",
+    "slot": "lunch",
+    "time": "1:00 PM",
+    "name": "Everyday dal / moong dal + 2 rotis, sabji, salad & curd",
+    "ingredients": [
+      {
+        "name": "Everyday dal / moong dal",
+        "amount": "90 g dry moong or toor dal, 1 tomato, cumin, turmeric, ginger, 1 tsp oil, water."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "amount": "150 g cucumber/carrot/tomato, lemon, salt; 200–250 g plain curd."
+      }
+    ],
+    "steps": [
+      "Everyday dal / moong dal: Rinse dal and pressure-cook in water with turmeric until soft. Heat oil with cumin and ginger, add tomato and cook down. Stir into dal and simmer. Adjust water and salt.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed.",
+      "Cucumber salad and curd: Wash produce, chop and toss with lemon and a little salt. Serve fresh with plain curd. Choose unsweetened curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 25 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min / 1 side | 5 min",
+    "kcal": 892,
+    "protein": 44,
+    "carbs": 140,
+    "fat": 21,
+    "emoji": "🍛",
+    "videos": [
+      {
+        "name": "Everyday dal / moong dal",
+        "url": "https://www.youtube.com/results?search_query=Everyday+dal+moong+dal+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "url": "https://www.youtube.com/results?search_query=Cucumber+salad+and+curd+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-thursday-snack",
+    "day": "Thursday",
+    "slot": "snack",
+    "time": "4:30 PM",
+    "name": "Roasted chana and milk",
+    "ingredients": [
+      {
+        "name": "Roasted chana and milk",
+        "amount": "50 g plain roasted chana and 300 ml toned milk."
+      }
+    ],
+    "steps": [
+      "Roasted chana and milk: Measure chana into a bowl. Serve with plain milk, without added sugar. No cooking needed if milk is pasteurised; otherwise boil first."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 snack | 2 min",
+    "kcal": 370,
+    "protein": 20,
+    "carbs": 44,
+    "fat": 12,
+    "emoji": "🥛",
+    "videos": [
+      {
+        "name": "Roasted chana and milk",
+        "url": "https://www.youtube.com/results?search_query=Roasted+chana+and+milk+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-thursday-dinner",
+    "day": "Thursday",
+    "slot": "dinner",
+    "time": "7:00 PM",
+    "name": "Tawa paneer tikka + 2 rotis & vegetables",
+    "ingredients": [
+      {
+        "name": "Tawa paneer tikka",
+        "amount": "200 g low-fat paneer, 100 g capsicum/onion, 60 g thick curd, tikka spices, lemon, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      }
+    ],
+    "steps": [
+      "Tawa paneer tikka: Mix curd, lemon and spices. Coat paneer and vegetables; refrigerate 15–30 minutes. Cook on a hot tawa with measured oil, turning until lightly browned.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 plate | 20 min + marinating / 2 rotis | 15 min + resting / 1 bowl | 15–20 min",
+    "kcal": 787,
+    "protein": 54,
+    "carbs": 73,
+    "fat": 32,
+    "emoji": "🍲",
+    "videos": [
+      {
+        "name": "Tawa paneer tikka",
+        "url": "https://www.youtube.com/results?search_query=Tawa+paneer+tikka+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-friday-preworkout",
+    "day": "Friday",
+    "slot": "preworkout",
+    "time": "6:00 AM",
+    "name": "Banana + water",
+    "ingredients": [
+      {
+        "name": "Banana (peeled)",
+        "amount": "1 medium (~120 g)"
+      },
+      {
+        "name": "Water",
+        "amount": "1 glass"
+      }
+    ],
+    "steps": [
+      "Peel and eat one medium banana.",
+      "Drink a glass of water. Optional before gym on Sunday."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "No cooking",
+    "kcal": 107,
+    "protein": 1,
+    "carbs": 27,
+    "fat": 0,
+    "emoji": "🍌",
+    "videos": []
+  },
+  {
+    "id": "v2-friday-breakfast",
+    "day": "Friday",
+    "slot": "breakfast",
+    "time": "8:15 AM",
+    "name": "Moong dal chilla",
+    "ingredients": [
+      {
+        "name": "Moong dal chilla",
+        "amount": "100 g dry split moong, 50 g onion/tomato, ginger, cumin, salt, 1 tsp oil; 200 g plain curd."
+      }
+    ],
+    "steps": [
+      "Moong dal chilla: Soak dal 3–4 hours in the fridge, drain and blend with ginger and a little water. Mix in chopped vegetables and spices. Spread batter on a hot nonstick tawa; cook both sides using the measured oil. Serve with curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "3 medium chillas | 15 min + soaking",
+    "kcal": 532,
+    "protein": 32,
+    "carbs": 76,
+    "fat": 13,
+    "emoji": "🥣",
+    "videos": [
+      {
+        "name": "Moong dal chilla",
+        "url": "https://www.youtube.com/watch?v=6JXC5N9hF6k",
+        "direct": true
+      }
+    ]
+  },
+  {
+    "id": "v2-friday-lunch",
+    "day": "Friday",
+    "slot": "lunch",
+    "time": "1:00 PM",
+    "name": "Chana dal + 2 rotis, sabji, salad & curd",
+    "ingredients": [
+      {
+        "name": "Chana dal",
+        "amount": "90 g dry chana dal, tomato, ginger, cumin, turmeric, coriander, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "amount": "150 g cucumber/carrot/tomato, lemon, salt; 200–250 g plain curd."
+      }
+    ],
+    "steps": [
+      "Chana dal: Soak 30–60 minutes; drain. Pressure-cook with fresh water until soft. Cook tomato and spices in measured oil, stir in dal and simmer briefly.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed.",
+      "Cucumber salad and curd: Wash produce, chop and toss with lemon and a little salt. Serve fresh with plain curd. Choose unsweetened curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 30 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min / 1 side | 5 min",
+    "kcal": 904,
+    "protein": 41,
+    "carbs": 138,
+    "fat": 25,
+    "emoji": "🍛",
+    "videos": [
+      {
+        "name": "Chana dal",
+        "url": "https://www.youtube.com/results?search_query=Chana+dal+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "url": "https://www.youtube.com/results?search_query=Cucumber+salad+and+curd+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-friday-snack",
+    "day": "Friday",
+    "slot": "snack",
+    "time": "4:30 PM",
+    "name": "Roasted chana and milk",
+    "ingredients": [
+      {
+        "name": "Roasted chana and milk",
+        "amount": "50 g plain roasted chana and 300 ml toned milk."
+      }
+    ],
+    "steps": [
+      "Roasted chana and milk: Measure chana into a bowl. Serve with plain milk, without added sugar. No cooking needed if milk is pasteurised; otherwise boil first."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 snack | 2 min",
+    "kcal": 370,
+    "protein": 20,
+    "carbs": 44,
+    "fat": 12,
+    "emoji": "🥛",
+    "videos": [
+      {
+        "name": "Roasted chana and milk",
+        "url": "https://www.youtube.com/results?search_query=Roasted+chana+and+milk+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-friday-dinner",
+    "day": "Friday",
+    "slot": "dinner",
+    "time": "7:00 PM",
+    "name": "Soya bhurji + 2 rotis & vegetables",
+    "ingredients": [
+      {
+        "name": "Soya bhurji",
+        "amount": "80 g dry soya granules (or minced chunks), 100 g onion/tomato, cumin, turmeric, chilli, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      }
+    ],
+    "steps": [
+      "Soya bhurji: Rehydrate soya as directed on the packet and drain. Cook onion and tomato with oil and spices. Add soya, stir and cook 5–8 minutes. Finish with lemon.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 20 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min",
+    "kcal": 666,
+    "protein": 54,
+    "carbs": 89,
+    "fat": 13,
+    "emoji": "🍲",
+    "videos": [
+      {
+        "name": "Soya bhurji",
+        "url": "https://www.youtube.com/results?search_query=Soya+bhurji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-saturday-preworkout",
+    "day": "Saturday",
+    "slot": "preworkout",
+    "time": "6:00 AM",
+    "name": "Banana + water",
+    "ingredients": [
+      {
+        "name": "Banana (peeled)",
+        "amount": "1 medium (~120 g)"
+      },
+      {
+        "name": "Water",
+        "amount": "1 glass"
+      }
+    ],
+    "steps": [
+      "Peel and eat one medium banana.",
+      "Drink a glass of water. Optional before gym on Sunday."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "No cooking",
+    "kcal": 107,
+    "protein": 1,
+    "carbs": 27,
+    "fat": 0,
+    "emoji": "🍌",
+    "videos": []
+  },
+  {
+    "id": "v2-saturday-breakfast",
+    "day": "Saturday",
+    "slot": "breakfast",
+    "time": "8:15 AM",
+    "name": "Sprouts and paneer bowl",
+    "ingredients": [
+      {
+        "name": "Sprouts and paneer bowl",
+        "amount": "200 g steamed moong sprouts, 150 g low-fat paneer, 100 g cucumber/tomato, lemon, cumin, salt."
+      }
+    ],
+    "steps": [
+      "Sprouts and paneer bowl: Steam sprouts until thoroughly cooked. Dice paneer and vegetables. Toss with sprouts, lemon, cumin and salt. Serve warm or chilled promptly."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 15 min",
+    "kcal": 365,
+    "protein": 38,
+    "carbs": 25,
+    "fat": 14,
+    "emoji": "🥣",
+    "videos": [
+      {
+        "name": "Sprouts and paneer bowl",
+        "url": "https://www.youtube.com/results?search_query=Sprouts+and+paneer+bowl+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-saturday-lunch",
+    "day": "Saturday",
+    "slot": "lunch",
+    "time": "1:00 PM",
+    "name": "Everyday dal / moong dal + 2 rotis, sabji, salad & curd",
+    "ingredients": [
+      {
+        "name": "Everyday dal / moong dal",
+        "amount": "90 g dry moong or toor dal, 1 tomato, cumin, turmeric, ginger, 1 tsp oil, water."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "amount": "150 g cucumber/carrot/tomato, lemon, salt; 200–250 g plain curd."
+      }
+    ],
+    "steps": [
+      "Everyday dal / moong dal: Rinse dal and pressure-cook in water with turmeric until soft. Heat oil with cumin and ginger, add tomato and cook down. Stir into dal and simmer. Adjust water and salt.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed.",
+      "Cucumber salad and curd: Wash produce, chop and toss with lemon and a little salt. Serve fresh with plain curd. Choose unsweetened curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 25 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min / 1 side | 5 min",
+    "kcal": 892,
+    "protein": 44,
+    "carbs": 140,
+    "fat": 21,
+    "emoji": "🍛",
+    "videos": [
+      {
+        "name": "Everyday dal / moong dal",
+        "url": "https://www.youtube.com/results?search_query=Everyday+dal+moong+dal+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "url": "https://www.youtube.com/results?search_query=Cucumber+salad+and+curd+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-saturday-snack",
+    "day": "Saturday",
+    "slot": "snack",
+    "time": "4:30 PM",
+    "name": "Roasted chana and milk",
+    "ingredients": [
+      {
+        "name": "Roasted chana and milk",
+        "amount": "50 g plain roasted chana and 300 ml toned milk."
+      }
+    ],
+    "steps": [
+      "Roasted chana and milk: Measure chana into a bowl. Serve with plain milk, without added sugar. No cooking needed if milk is pasteurised; otherwise boil first."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 snack | 2 min",
+    "kcal": 370,
+    "protein": 20,
+    "carbs": 44,
+    "fat": 12,
+    "emoji": "🥛",
+    "videos": [
+      {
+        "name": "Roasted chana and milk",
+        "url": "https://www.youtube.com/results?search_query=Roasted+chana+and+milk+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-saturday-dinner",
+    "day": "Saturday",
+    "slot": "dinner",
+    "time": "7:00 PM",
+    "name": "Paneer sabji + 2 rotis & vegetables",
+    "ingredients": [
+      {
+        "name": "Paneer sabji",
+        "amount": "200 g low-fat paneer, 120 g tomato/onion, cumin, ginger, coriander powder, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      }
+    ],
+    "steps": [
+      "Paneer sabji: Saute onion, ginger and spices in oil. Add tomato and cook until soft. Add water to make gravy, then paneer cubes; simmer gently for 3–5 minutes.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 20 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min",
+    "kcal": 757,
+    "protein": 52,
+    "carbs": 72,
+    "fat": 30,
+    "emoji": "🍲",
+    "videos": [
+      {
+        "name": "Paneer sabji",
+        "url": "https://www.youtube.com/results?search_query=Paneer+sabji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-sunday-preworkout",
+    "day": "Sunday",
+    "slot": "preworkout",
+    "time": "6:00 AM",
+    "name": "Banana + water",
+    "ingredients": [
+      {
+        "name": "Banana (peeled)",
+        "amount": "1 medium (~120 g)"
+      },
+      {
+        "name": "Water",
+        "amount": "1 glass"
+      }
+    ],
+    "steps": [
+      "Peel and eat one medium banana.",
+      "Drink a glass of water. Optional before gym on Sunday."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed. Sunday banana is optional.",
+    "prep": "See recipe steps",
+    "cook": "No cooking",
+    "kcal": 107,
+    "protein": 1,
+    "carbs": 27,
+    "fat": 0,
+    "emoji": "🍌",
+    "videos": []
+  },
+  {
+    "id": "v2-sunday-breakfast",
+    "day": "Sunday",
+    "slot": "breakfast",
+    "time": "8:15 AM",
+    "name": "Besan chilla",
+    "ingredients": [
+      {
+        "name": "Besan chilla",
+        "amount": "100 g besan, 70 g onion/tomato/coriander, ajwain, turmeric, water, 1 tsp oil; 200 g plain curd."
+      }
+    ],
+    "steps": [
+      "Besan chilla: Whisk besan with water and spices to make a pourable batter. Stir in vegetables. Spread thinly on a hot tawa, cook until firm, flip and cook through. Serve with curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "3 medium chillas | 15 min",
+    "kcal": 578,
+    "protein": 30,
+    "carbs": 72,
+    "fat": 19,
+    "emoji": "🥣",
+    "videos": [
+      {
+        "name": "Besan chilla",
+        "url": "https://www.youtube.com/watch?v=SeW3Ae8JsSg",
+        "direct": true
+      }
+    ]
+  },
+  {
+    "id": "v2-sunday-lunch",
+    "day": "Sunday",
+    "slot": "lunch",
+    "time": "1:00 PM",
+    "name": "Chole masala + 2 rotis, sabji, salad & curd",
+    "ingredients": [
+      {
+        "name": "Chole masala",
+        "amount": "90 g dry chickpeas, 100 g onion/tomato, ginger, chole masala, cumin, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "amount": "150 g cucumber/carrot/tomato, lemon, salt; 200–250 g plain curd."
+      }
+    ],
+    "steps": [
+      "Chole masala: Soak chickpeas overnight in the fridge. Drain and pressure-cook in fresh water until tender. Saute onion, tomato and spices in oil; stir in chickpeas and simmer 8–10 minutes.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed.",
+      "Cucumber salad and curd: Wash produce, chop and toss with lemon and a little salt. Serve fresh with plain curd. Choose unsweetened curd."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 30 min + soaking / 2 rotis | 15 min + resting / 1 bowl | 15–20 min / 1 side | 5 min",
+    "kcal": 920,
+    "protein": 41,
+    "carbs": 140,
+    "fat": 26,
+    "emoji": "🍛",
+    "videos": [
+      {
+        "name": "Chole masala",
+        "url": "https://www.youtube.com/results?search_query=Chole+masala+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Cucumber salad and curd",
+        "url": "https://www.youtube.com/results?search_query=Cucumber+salad+and+curd+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-sunday-snack",
+    "day": "Sunday",
+    "slot": "snack",
+    "time": "4:30 PM",
+    "name": "Roasted chana and milk",
+    "ingredients": [
+      {
+        "name": "Roasted chana and milk",
+        "amount": "50 g plain roasted chana and 300 ml toned milk."
+      }
+    ],
+    "steps": [
+      "Roasted chana and milk: Measure chana into a bowl. Serve with plain milk, without added sugar. No cooking needed if milk is pasteurised; otherwise boil first."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 snack | 2 min",
+    "kcal": 370,
+    "protein": 20,
+    "carbs": 44,
+    "fat": 12,
+    "emoji": "🥛",
+    "videos": [
+      {
+        "name": "Roasted chana and milk",
+        "url": "https://www.youtube.com/results?search_query=Roasted+chana+and+milk+Hindi+recipe",
+        "direct": false
+      }
+    ]
+  },
+  {
+    "id": "v2-sunday-dinner",
+    "day": "Sunday",
+    "slot": "dinner",
+    "time": "7:00 PM",
+    "name": "Soya chunks curry / sabji + 2 rotis & vegetables",
+    "ingredients": [
+      {
+        "name": "Soya chunks curry / sabji",
+        "amount": "80 g dry soya chunks, 100 g onion/tomato, ginger, turmeric, cumin, garam masala, 1 tsp oil."
+      },
+      {
+        "name": "Whole-wheat roti",
+        "amount": "60 g whole-wheat atta, water as needed, optional pinch of salt."
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "amount": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil."
+      }
+    ],
+    "steps": [
+      "Soya chunks curry / sabji: Boil chunks according to the pack, rinse and squeeze out water. Cook onion and tomato with oil and spices. Add soya and water; simmer 8–10 minutes.",
+      "Whole-wheat roti: Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "Mixed vegetable sabji: Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed."
+    ],
+    "tip": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+    "prep": "See recipe steps",
+    "cook": "1 large bowl | 25 min / 2 rotis | 15 min + resting / 1 bowl | 15–20 min",
+    "kcal": 666,
+    "protein": 54,
+    "carbs": 89,
+    "fat": 13,
+    "emoji": "🍲",
+    "videos": [
+      {
+        "name": "Soya chunks curry / sabji",
+        "url": "https://www.youtube.com/watch?v=fmD9cJ51xng",
+        "direct": true
+      },
+      {
+        "name": "Whole-wheat roti",
+        "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+        "direct": false
+      },
+      {
+        "name": "Mixed vegetable sabji",
+        "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+        "direct": false
+      }
+    ]
   }
 ];

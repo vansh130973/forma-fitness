@@ -1,0 +1,213 @@
+{
+  "recipes": [
+    {
+      "id": "moong-chilla",
+      "name": "Moong dal chilla",
+      "portion": "3 medium chillas | 15 min + soaking",
+      "ingredients": "100 g dry split moong, 50 g onion/tomato, ginger, cumin, salt, 1 tsp oil; 200 g plain curd.",
+      "method": "Soak dal 3–4 hours in the fridge, drain and blend with ginger and a little water. Mix in chopped vegetables and spices. Spread batter on a hot nonstick tawa; cook both sides using the measured oil. Serve with curd.",
+      "url": "https://www.youtube.com/watch?v=6JXC5N9hF6k",
+      "direct": true
+    },
+    {
+      "id": "besan-chilla",
+      "name": "Besan chilla",
+      "portion": "3 medium chillas | 15 min",
+      "ingredients": "100 g besan, 70 g onion/tomato/coriander, ajwain, turmeric, water, 1 tsp oil; 200 g plain curd.",
+      "method": "Whisk besan with water and spices to make a pourable batter. Stir in vegetables. Spread thinly on a hot tawa, cook until firm, flip and cook through. Serve with curd.",
+      "url": "https://www.youtube.com/watch?v=SeW3Ae8JsSg",
+      "direct": true
+    },
+    {
+      "id": "oats",
+      "name": "Vegetable masala oats",
+      "portion": "1 bowl | 15 min",
+      "ingredients": "80 g rolled oats, 150 g mixed vegetables, 1 tsp oil, cumin, turmeric, 250–300 ml water; 250 g curd.",
+      "method": "Heat oil and cumin. Add finely chopped vegetables and spices; saute briefly. Stir in oats and water. Simmer until soft, adding water as needed. Serve with curd.",
+      "url": "https://www.youtube.com/results?search_query=Vegetable+masala+oats+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "sandwich",
+      "name": "Paneer sandwich",
+      "portion": "2 sandwiches | 15 min",
+      "ingredients": "4 whole-wheat bread slices, 150 g low-fat paneer, 50 g cucumber/capsicum, mint chutney, pepper; 1 tsp oil.",
+      "method": "Crumble paneer with spices and chopped vegetables. Spread chutney on bread and add filling. Toast both sides in a pan using measured oil. Skip butter and mayonnaise.",
+      "url": "https://www.youtube.com/results?search_query=Paneer+sandwich+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "sprouts",
+      "name": "Sprouts and paneer bowl",
+      "portion": "1 large bowl | 15 min",
+      "ingredients": "200 g steamed moong sprouts, 150 g low-fat paneer, 100 g cucumber/tomato, lemon, cumin, salt.",
+      "method": "Steam sprouts until thoroughly cooked. Dice paneer and vegetables. Toss with sprouts, lemon, cumin and salt. Serve warm or chilled promptly.",
+      "url": "https://www.youtube.com/results?search_query=Sprouts+and+paneer+bowl+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "dal",
+      "name": "Everyday dal / moong dal",
+      "portion": "1 large bowl | 25 min",
+      "ingredients": "90 g dry moong or toor dal, 1 tomato, cumin, turmeric, ginger, 1 tsp oil, water.",
+      "method": "Rinse dal and pressure-cook in water with turmeric until soft. Heat oil with cumin and ginger, add tomato and cook down. Stir into dal and simmer. Adjust water and salt.",
+      "url": "https://www.youtube.com/results?search_query=Everyday+dal+moong+dal+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "chole",
+      "name": "Chole masala",
+      "portion": "1 large bowl | 30 min + soaking",
+      "ingredients": "90 g dry chickpeas, 100 g onion/tomato, ginger, chole masala, cumin, 1 tsp oil.",
+      "method": "Soak chickpeas overnight in the fridge. Drain and pressure-cook in fresh water until tender. Saute onion, tomato and spices in oil; stir in chickpeas and simmer 8–10 minutes.",
+      "url": "https://www.youtube.com/results?search_query=Chole+masala+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "rajma",
+      "name": "Rajma masala",
+      "portion": "1 large bowl | 35 min + soaking",
+      "ingredients": "90 g dry rajma, 100 g onion/tomato, ginger, cumin, garam masala, 1 tsp oil.",
+      "method": "Soak beans overnight in the fridge, drain, then boil vigorously in fresh water for at least 30 minutes; continue cooking until completely soft (or follow a safe pressure-cooker method). Simmer with cooked onion-tomato masala.",
+      "url": "https://www.youtube.com/results?search_query=Rajma+masala+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "chana-dal",
+      "name": "Chana dal",
+      "portion": "1 large bowl | 30 min",
+      "ingredients": "90 g dry chana dal, tomato, ginger, cumin, turmeric, coriander, 1 tsp oil.",
+      "method": "Soak 30–60 minutes; drain. Pressure-cook with fresh water until soft. Cook tomato and spices in measured oil, stir in dal and simmer briefly.",
+      "url": "https://www.youtube.com/results?search_query=Chana+dal+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "soya",
+      "name": "Soya chunks curry / sabji",
+      "portion": "1 large bowl | 25 min",
+      "ingredients": "80 g dry soya chunks, 100 g onion/tomato, ginger, turmeric, cumin, garam masala, 1 tsp oil.",
+      "method": "Boil chunks according to the pack, rinse and squeeze out water. Cook onion and tomato with oil and spices. Add soya and water; simmer 8–10 minutes.",
+      "url": "https://www.youtube.com/watch?v=fmD9cJ51xng",
+      "direct": true
+    },
+    {
+      "id": "paneer-bhurji",
+      "name": "Paneer bhurji",
+      "portion": "1 large bowl | 15 min",
+      "ingredients": "200 g low-fat paneer, 100 g onion/tomato/capsicum, cumin, turmeric, chilli, 1 tsp oil.",
+      "method": "Heat oil and cumin, saute vegetables and spices until soft. Crumble in paneer and stir for 2–3 minutes. Finish with coriander and lemon.",
+      "url": "https://www.youtube.com/watch?v=187Vs9wucFE",
+      "direct": true
+    },
+    {
+      "id": "tikka",
+      "name": "Tawa paneer tikka",
+      "portion": "1 plate | 20 min + marinating",
+      "ingredients": "200 g low-fat paneer, 100 g capsicum/onion, 60 g thick curd, tikka spices, lemon, 1 tsp oil.",
+      "method": "Mix curd, lemon and spices. Coat paneer and vegetables; refrigerate 15–30 minutes. Cook on a hot tawa with measured oil, turning until lightly browned.",
+      "url": "https://www.youtube.com/results?search_query=Tawa+paneer+tikka+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "soya-bhurji",
+      "name": "Soya bhurji",
+      "portion": "1 large bowl | 20 min",
+      "ingredients": "80 g dry soya granules (or minced chunks), 100 g onion/tomato, cumin, turmeric, chilli, 1 tsp oil.",
+      "method": "Rehydrate soya as directed on the packet and drain. Cook onion and tomato with oil and spices. Add soya, stir and cook 5–8 minutes. Finish with lemon.",
+      "url": "https://www.youtube.com/results?search_query=Soya+bhurji+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "paneer-sabji",
+      "name": "Paneer sabji",
+      "portion": "1 large bowl | 20 min",
+      "ingredients": "200 g low-fat paneer, 120 g tomato/onion, cumin, ginger, coriander powder, 1 tsp oil.",
+      "method": "Saute onion, ginger and spices in oil. Add tomato and cook until soft. Add water to make gravy, then paneer cubes; simmer gently for 3–5 minutes.",
+      "url": "https://www.youtube.com/results?search_query=Paneer+sabji+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "roti",
+      "name": "Whole-wheat roti",
+      "portion": "2 rotis | 15 min + resting",
+      "ingredients": "60 g whole-wheat atta, water as needed, optional pinch of salt.",
+      "method": "Knead soft dough, rest 15 minutes, divide into two balls, roll thin and cook on a hot tawa on both sides until done. Skip extra ghee.",
+      "url": "https://www.youtube.com/results?search_query=Whole-wheat+roti+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "sabji",
+      "name": "Mixed vegetable sabji",
+      "portion": "1 bowl | 15–20 min",
+      "ingredients": "150–200 g seasonal vegetables, cumin, turmeric, salt, 1 tsp oil.",
+      "method": "Wash and chop vegetables. Heat oil with cumin; add vegetables and spices. Cover and cook until tender, adding a little water if needed.",
+      "url": "https://www.youtube.com/results?search_query=Mixed+vegetable+sabji+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "snack",
+      "name": "Roasted chana and milk",
+      "portion": "1 snack | 2 min",
+      "ingredients": "50 g plain roasted chana and 300 ml toned milk.",
+      "method": "Measure chana into a bowl. Serve with plain milk, without added sugar. No cooking needed if milk is pasteurised; otherwise boil first.",
+      "url": "https://www.youtube.com/results?search_query=Roasted+chana+and+milk+Hindi+recipe",
+      "direct": false
+    },
+    {
+      "id": "salad",
+      "name": "Cucumber salad and curd",
+      "portion": "1 side | 5 min",
+      "ingredients": "150 g cucumber/carrot/tomato, lemon, salt; 200–250 g plain curd.",
+      "method": "Wash produce, chop and toss with lemon and a little salt. Serve fresh with plain curd. Choose unsweetened curd.",
+      "url": "https://www.youtube.com/results?search_query=Cucumber+salad+and+curd+Hindi+recipe",
+      "direct": false
+    }
+  ],
+  "week": [
+    [
+      "Monday",
+      "moong-chilla",
+      "dal",
+      "soya"
+    ],
+    [
+      "Tuesday",
+      "besan-chilla",
+      "chole",
+      "paneer-bhurji"
+    ],
+    [
+      "Wednesday",
+      "oats",
+      "rajma",
+      "soya"
+    ],
+    [
+      "Thursday",
+      "sandwich",
+      "dal",
+      "tikka"
+    ],
+    [
+      "Friday",
+      "moong-chilla",
+      "chana-dal",
+      "soya-bhurji"
+    ],
+    [
+      "Saturday",
+      "sprouts",
+      "dal",
+      "paneer-sabji"
+    ],
+    [
+      "Sunday",
+      "besan-chilla",
+      "chole",
+      "soya"
+    ]
+  ],
+  "targets": "Starting goals: 2,400 kcal • 140–160 g protein • 2.5–3 L water. Actual meal totals are not calculated.",
+  "note": "Lunch: add 2 rotis, vegetables, salad and plain curd. Dinner: add 2 rotis and vegetables. Dry weights are before cooking. Use measured oil.",
+  "prep": "Soak legumes in the fridge overnight; refrigerate cooked food promptly and use within 3–4 days or freeze. Prepare batter ahead, portion chana and measure cooking oil. Compare weekly average weight and waist; review portions if progress stalls."
+}

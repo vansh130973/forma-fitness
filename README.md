@@ -1,3 +1,7 @@
+# December diet update
+
+See [DIET_UPDATE.md](DIET_UPDATE.md) for the updated 5-meal schedule, legacy history behavior and nutrition assumptions. Older descriptions below refer to the original release.
+
 # Forma | MongoDB-backed Diet & Fitness Management
 
 A responsive personal fitness website upgraded from browser-only storage to a **private MongoDB Atlas-backed account**. Includes the full seven-day vegetarian diet plan and 21 recipes, gym exercise guides and logging, weight and body-fat trends, a nutrition dashboard and weekly reports.

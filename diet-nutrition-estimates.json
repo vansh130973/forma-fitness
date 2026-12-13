@@ -1,0 +1,205 @@
+{
+  "units": "per 100 g or ml, kcal/protein/carbs/fat",
+  "notes": "Estimates use generic food values and low-fat paneer (180 kcal, 20 g protein/100 g). Log a custom food instead if portions or ingredients differ. Targets are not guaranteed.",
+  "references": [
+    "https://fdc.nal.usda.gov/",
+    "https://clearcals.com/blogs/soya-chunks-calories/",
+    "https://www.dietghar.com/blogs/paneer-vs-egg-protein-per-serving-india"
+  ],
+  "referenceValues": {
+    "moong": [
+      347,
+      24,
+      63,
+      1.2
+    ],
+    "besan": [
+      387,
+      22.4,
+      57.8,
+      6.7
+    ],
+    "oats": [
+      379,
+      13.2,
+      67.7,
+      6.5
+    ],
+    "bread": [
+      250,
+      10,
+      45,
+      4
+    ],
+    "paneer": [
+      180,
+      20,
+      4,
+      9
+    ],
+    "veg": [
+      35,
+      1.5,
+      7,
+      0.3
+    ],
+    "curd": [
+      61,
+      3.5,
+      4.7,
+      3.3
+    ],
+    "oil": [
+      900,
+      0,
+      0,
+      100
+    ],
+    "chickpeas": [
+      378,
+      20.5,
+      63,
+      6
+    ],
+    "rajma": [
+      333,
+      23.6,
+      60,
+      0.8
+    ],
+    "chana_dal": [
+      360,
+      21,
+      60,
+      5
+    ],
+    "soya": [
+      345,
+      52,
+      33,
+      0.5
+    ],
+    "atta": [
+      340,
+      13.2,
+      72,
+      2.5
+    ],
+    "sprouts": [
+      30,
+      3,
+      6,
+      0.2
+    ],
+    "banana": [
+      89,
+      1.1,
+      22.8,
+      0.3
+    ],
+    "roasted": [
+      380,
+      21,
+      60,
+      6
+    ],
+    "milk": [
+      60,
+      3.2,
+      4.8,
+      3
+    ]
+  },
+  "recipePortions": {
+    "moong-chilla": {
+      "moong": 100,
+      "veg": 50,
+      "oil": 5,
+      "curd": 200
+    },
+    "besan-chilla": {
+      "besan": 100,
+      "veg": 70,
+      "oil": 5,
+      "curd": 200
+    },
+    "oats": {
+      "oats": 80,
+      "veg": 150,
+      "oil": 5,
+      "curd": 250
+    },
+    "sandwich": {
+      "bread": 100,
+      "paneer": 150,
+      "veg": 50,
+      "oil": 5
+    },
+    "sprouts": {
+      "sprouts": 200,
+      "paneer": 150,
+      "veg": 100
+    },
+    "dal": {
+      "moong": 90,
+      "veg": 100,
+      "oil": 5
+    },
+    "chole": {
+      "chickpeas": 90,
+      "veg": 100,
+      "oil": 5
+    },
+    "rajma": {
+      "rajma": 90,
+      "veg": 100,
+      "oil": 5
+    },
+    "chana-dal": {
+      "chana_dal": 90,
+      "veg": 100,
+      "oil": 5
+    },
+    "soya": {
+      "soya": 80,
+      "veg": 100,
+      "oil": 5
+    },
+    "paneer-bhurji": {
+      "paneer": 200,
+      "veg": 100,
+      "oil": 5
+    },
+    "tikka": {
+      "paneer": 200,
+      "veg": 100,
+      "curd": 60,
+      "oil": 5
+    },
+    "soya-bhurji": {
+      "soya": 80,
+      "veg": 100,
+      "oil": 5
+    },
+    "paneer-sabji": {
+      "paneer": 200,
+      "veg": 120,
+      "oil": 5
+    },
+    "roti": {
+      "atta": 60
+    },
+    "sabji": {
+      "veg": 175,
+      "oil": 5
+    },
+    "snack": {
+      "roasted": 50,
+      "milk": 300
+    },
+    "salad": {
+      "veg": 150,
+      "curd": 225
+    }
+  }
+}
